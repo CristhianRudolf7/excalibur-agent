@@ -3,7 +3,7 @@ name: Windows
 on:
   workflow_dispatch:
   push:
-    branches: [main, platform-windows]
+    branches: [main]
   pull_request:
     branches: [main]
 

@@ -53,8 +53,8 @@ the Darwin backend worker must test the backend selection itself.
 
 ## GitHub Actions
 
-`.github/workflows/macos.yml` runs on manual dispatch and pushes to
-`platform-mac` only. The requested matrix is `macos-latest`/arm64 and
+`.github/workflows/macos.yml` runs on manual dispatch, pushes to `main` and
+pull requests targeting `main`. The requested matrix is `macos-latest`/arm64 and
 `macos-13`/amd64, with independent failures. Each Go job checks the native
 architecture and default CGO availability, builds, vets and runs the full race
 suite with two package workers. The test step has a 60-minute limit and Go's

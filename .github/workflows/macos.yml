@@ -3,7 +3,7 @@ name: macOS
 on:
   workflow_dispatch:
   push:
-    branches: [main, platform-mac]
+    branches: [main]
   pull_request:
     branches: [main]
 
